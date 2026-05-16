@@ -1,0 +1,6 @@
+{
+  "name": "MCS Coffee Shop",
+  "description": "A modern, professional coffee shop web application with product browsing, shopping cart, user orders, and a complete admin dashboard managed via Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
